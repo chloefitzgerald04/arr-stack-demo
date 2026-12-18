@@ -22,3 +22,24 @@ Username - admin
 Password - Admin123 
 ```
 Please change this password before actually deploying this k thx
+
+
+## Usage
+
+### Services Included
+
+| Name        | Port |
+|-------------|------|
+| Radarr      | 7878 |
+| Prowlarr    | 9696 |
+| Qbittorrent | 8080 |
+| Sonarr      | 8989 |
+| Jellyfin    | 8096 |
+
+### Default Mount paths
+
+| Name        | Path                 |
+|-------------|----------------------|
+| Movies      | /mnt/media/Movies    |
+| TV          | /mnt/media/TV        |
+| Downloads   | /mnt/media/downloads |
